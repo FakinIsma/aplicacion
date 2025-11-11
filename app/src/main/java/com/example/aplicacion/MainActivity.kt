@@ -16,7 +16,6 @@
  import androidx.compose.material.icons.filled.Person
  import androidx.compose.material3.ButtonColors
  import androidx.compose.material3.Checkbox
- import androidx.compose.material3.CheckboxDefaults
  import androidx.compose.material3.Icon
  import androidx.compose.material3.OutlinedButton
  import androidx.compose.material3.Scaffold
@@ -39,7 +38,7 @@
  @Composable
  @Preview
 
- fun login(){
+ fun Login(){
      Scaffold(containerColor = Color(0xFF5C8ABF)) {innerPadding ->
          Column(modifier = Modifier
              .padding(innerPadding)
@@ -53,7 +52,7 @@
                      contentDescription = "Imagen de marca"
                  )
              }
-             var text = remember { mutableStateOf("") }
+             val text = remember { mutableStateOf("") }
 
                  TextField(
                      value = "",
@@ -69,7 +68,7 @@
                          }
                  )
              Spacer (modifier = Modifier.height(20.dp))
-             var password = remember { mutableStateOf("") }
+             val password = remember { mutableStateOf("") }
                  TextField(
                      value = "",
                      onValueChange = { newPassword -> password  },
@@ -115,7 +114,7 @@
  @Composable
  @Preview
 
- fun register(){
+ fun Register(){
      Scaffold(containerColor = Color(0xFF5C8ABF)){innerPadding->
          Column(modifier = Modifier.padding(innerPadding),verticalArrangement = Arrangement.Center
              ,horizontalAlignment = Alignment.CenterHorizontally){
